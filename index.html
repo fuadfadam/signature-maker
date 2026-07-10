@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Signature Maker</title>
+
+    <link rel="icon" href="sgn.png" type="image/png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app-container">
+    <main class="glass-panel">
+        <header class="header">
+            <h1>Signature Maker</h1>
+            <p>Draw your signature and download it as a high-quality transparent PNG.</p>
+        </header>
+
+        <section class="canvas-wrapper">
+            <canvas id="signature-pad"></canvas>
+            <div class="placeholder-text" id="placeholder-text">Sign here...</div>
+        </section>
+
+        <section class="toolbar">
+            <div class="settings-group">
+                <div class="tool">
+                    <label for="color-picker" title="Pen Color"><i class="fa-solid fa-palette"></i></label>
+                    <input type="color" id="color-picker" value="#ffffff">
+                </div>
+
+                <div class="tool">
+                    <label for="pen-weight" title="Pen Weight"><i class="fa-solid fa-pen-nib"></i></label>
+                    <input type="range" id="pen-weight" min="1" max="10" value="3">
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="actions-group">
+                <button id="undo-btn" class="btn btn-icon" title="Undo">
+                    <i class="fa-solid fa-rotate-left"></i>
+                </button>
+                <button id="clear-btn" class="btn btn-danger">
+                    <i class="fa-solid fa-trash"></i> Clear
+                </button>
+                <button id="download-btn" class="btn btn-primary">
+                    <i class="fa-solid fa-download"></i> Download PNG
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Designed with 🫀️ by <a href="https://github.com/fuadfadam" target="_blank">Fuad</a>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
